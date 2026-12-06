@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: adil-business-os
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: MCP_API_TOKEN
+        sync: false
+      - key: ALLOWED_HOSTS
+        value: adil-business-os.onrender.com,adil-business-os.onrender.com:*
+      - key: ALLOWED_ORIGINS
+        value: https://adil-business-os.onrender.com
